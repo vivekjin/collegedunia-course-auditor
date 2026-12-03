@@ -1,0 +1,44 @@
+# Virtual environments & Python build artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Test & coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables & secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Proprietary datasets, SQLite state, web/LLM caches & runtime lockfiles
+cache/
+data/input/
+data/output/
+logs/
+*.log
+*.parquet
+*.xlsx
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.lock
+
+# Temporary & OS/IDE files
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
